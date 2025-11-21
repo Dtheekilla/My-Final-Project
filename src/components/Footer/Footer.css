@@ -1,0 +1,110 @@
+/* src/components/Footer/Footer.css */
+.footer {
+  background-color: var(--primary-color);
+  color: var(--light-text-color);
+  padding: 3rem 0;
+  font-size: 0.9rem;
+}
+
+.footer .container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 200px;
+  margin-bottom: 1rem;
+}
+
+.footer-section h3 {
+  color: var(--accent-color);
+  margin-bottom: 1.5rem;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+}
+
+.footer-section p,
+.footer-section ul li {
+  color: var(--light-text-color);
+  margin-bottom: 0.5rem;
+}
+
+.footer-section ul {
+  padding-left: 0;
+}
+
+.footer-section ul li a {
+  color: var(--light-text-color);
+  transition: color var(--transition-speed);
+}
+
+.footer-section ul li a:hover {
+  color: var(--accent-color);
+}
+
+.footer-section.contact p i {
+  margin-right: 10px;
+  color: var(--accent-color);
+}
+
+.footer-section.contact a {
+  color: var(--light-text-color);
+}
+
+.footer-section.contact a:hover {
+  color: var(--accent-color);
+}
+
+.social-links a {
+  color: var(--light-text-color);
+  font-size: 1.5rem;
+  margin-right: 1rem;
+  transition: color var(--transition-speed);
+}
+
+.social-links a:hover {
+  color: var(--accent-color);
+}
+
+.footer-bottom {
+  width: 100%;
+  text-align: center;
+  padding-top: 2rem;
+  margin-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .footer .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-section {
+    min-width: unset;
+    width: 100%;
+  }
+
+  .footer-section.contact p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .social-links {
+    display: flex;
+    justify-content: center;
+  }
+}

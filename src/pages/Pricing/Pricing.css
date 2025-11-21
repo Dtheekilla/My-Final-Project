@@ -1,0 +1,62 @@
+/* src/pages/Pricing/Pricing.css */
+.pricing-page {
+  padding-top: 0; /* Navbar handles padding */
+}
+
+.pricing-hero {
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  padding: 6rem 0 4rem;
+  text-align: center;
+}
+
+.pricing-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: var(--white-color);
+}
+
+.pricing-hero p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.pricing-plans-section {
+  padding: 5rem 0;
+  background-color: var(--secondary-color);
+  text-align: center;
+}
+
+.pricing-plans-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: var(--primary-color);
+}
+
+.pricing-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  align-items: flex-start; /* Align cards at the top */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .pricing-hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .pricing-hero p {
+    font-size: 1rem;
+  }
+
+  .pricing-plans-section h2 {
+    font-size: 2rem;
+  }
+
+  .pricing-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,6 @@
+/* src/App.css */
+/* Add any app-wide styles here if necessary */
+main {
+  min-height: calc(100vh - 120px); /* Adjust based on Navbar and Footer height */
+  padding-top: 60px; /* To prevent content from being hidden by sticky Navbar */
+}

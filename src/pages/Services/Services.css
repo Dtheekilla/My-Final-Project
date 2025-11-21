@@ -1,0 +1,140 @@
+/* src/pages/Services/Services.css */
+.services-page {
+  padding-top: 0; /* Navbar handles padding */
+}
+
+.services-hero {
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  padding: 6rem 0 4rem;
+  text-align: center;
+}
+
+.services-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: var(--white-color);
+}
+
+.services-hero p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.services-grid-section {
+  padding: 5rem 0;
+  background-color: var(--white-color);
+  text-align: center;
+}
+
+.services-grid-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: var(--primary-color);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+/* Pricing Tables Preview Section */
+.pricing-tables-preview {
+  padding: 5rem 0;
+  background-color: var(--secondary-color);
+  text-align: center;
+}
+
+.pricing-tables-preview h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--primary-color);
+}
+
+.pricing-tables-preview .sub-heading {
+  font-size: 1.1rem;
+  color: var(--text-color);
+  margin-bottom: 3rem;
+}
+
+.pricing-preview-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.pricing-preview-card {
+  background-color: var(--white-color);
+  padding: 2.5rem;
+  border-radius: var(--border-radius);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+}
+
+.pricing-preview-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.pricing-preview-card.featured {
+  border: 2px solid var(--accent-color);
+  transform: scale(1.03);
+}
+
+.pricing-preview-card.featured:hover {
+  transform: translateY(-10px) scale(1.03);
+}
+
+.pricing-preview-card h3 {
+  font-size: 1.8rem;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.pricing-preview-card p {
+  font-size: 1.2rem;
+  color: var(--text-color);
+  margin-bottom: 1.5rem;
+}
+
+.pricing-preview-card p span {
+  font-weight: 700;
+  color: var(--accent-color);
+}
+
+.pricing-preview-card ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 2rem;
+}
+
+.pricing-preview-card ul li {
+  margin-bottom: 0.8rem;
+  color: var(--text-color);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .services-hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .services-hero p {
+    font-size: 1rem;
+  }
+
+  .services-grid-section h2,
+  .pricing-tables-preview h2 {
+    font-size: 2rem;
+  }
+
+  .services-grid,
+  .pricing-preview-cards {
+    grid-template-columns: 1fr;
+  }
+}
